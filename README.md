@@ -41,3 +41,6 @@ $ . ./run.sh; run
 ```sh
 $ dotnet run
 ```
+
+# Architecture
+<img width="757" height="426" alt="azure-with-keyvault-architecture" src="https://github.com/user-attachments/assets/58836558-ac20-42f3-b47e-c49a9e25f8ae" />
